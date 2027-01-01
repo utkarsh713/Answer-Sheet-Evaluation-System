@@ -2,7 +2,7 @@
 
 An AI-powered university examination evaluation platform designed to automate student answer sheet evaluation using Artificial Intelligence (AI), Optical Character Recognition (OCR), and Natural Language Processing (NLP). The system generates question-wise marks and feedback, supports faculty verification, and enables students to securely access their evaluated answer sheets and examination results.
 
-## 🚀 Key Features     
+## 🚀 Key Features      
 
 - **Question Paper Management:** Upload and manage examination question papers.
 - **Answer Key Management:** Define correct answers and subject-specific marking rubrics.
